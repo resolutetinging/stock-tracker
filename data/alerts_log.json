@@ -1,11 +1,11 @@
 {
   "2408:daily_change_pct": {
-    "last_sent_date": "2026-11-28",
-    "last_value": 9.87
+    "last_sent_date": "2026-12-02",
+    "last_value": 9.01
   },
   "2344:daily_change_pct": {
-    "last_sent_date": "2026-11-28",
-    "last_value": 9.52
+    "last_sent_date": "2026-12-02",
+    "last_value": 7.02
   },
   "00878:52w_high": {
     "last_sent_date": "2026-10-29",
@@ -20,8 +20,8 @@
     "last_value": 9.82
   },
   "3661:daily_change_pct": {
-    "last_sent_date": "2026-11-27",
-    "last_value": -7.92
+    "last_sent_date": "2026-12-02",
+    "last_value": 7.09
   },
   "2454:daily_change_pct": {
     "last_sent_date": "2026-11-27",
