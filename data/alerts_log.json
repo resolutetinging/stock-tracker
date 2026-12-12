@@ -1,31 +1,31 @@
 {
   "2408:daily_change_pct": {
-    "last_sent_date": "2026-12-09",
-    "last_value": -6.83
+    "last_sent_date": "2026-12-12",
+    "last_value": -6.77
   },
   "2344:daily_change_pct": {
-    "last_sent_date": "2026-12-05",
-    "last_value": 5.26
+    "last_sent_date": "2026-12-12",
+    "last_value": -7.34
   },
   "00878:52w_high": {
     "last_sent_date": "2026-10-29",
     "last_value": 35.65
   },
   "2303:daily_change_pct": {
-    "last_sent_date": "2026-11-27",
-    "last_value": -9.99
+    "last_sent_date": "2026-12-12",
+    "last_value": -5.33
   },
   "3017:daily_change_pct": {
-    "last_sent_date": "2026-12-09",
-    "last_value": -9.98
+    "last_sent_date": "2026-12-12",
+    "last_value": -9.86
   },
   "3661:daily_change_pct": {
-    "last_sent_date": "2026-12-05",
-    "last_value": 6.87
+    "last_sent_date": "2026-12-12",
+    "last_value": -9.5
   },
   "2454:daily_change_pct": {
-    "last_sent_date": "2026-12-11",
-    "last_value": 5.27
+    "last_sent_date": "2026-12-12",
+    "last_value": -8.17
   },
   "2454:52w_high": {
     "last_sent_date": "2026-09-25",
@@ -48,16 +48,16 @@
     "last_value": 3685.0
   },
   "006208:daily_change_pct": {
-    "last_sent_date": "2026-12-09",
-    "last_value": -5.06
+    "last_sent_date": "2026-12-12",
+    "last_value": -5.81
   },
   "2317:daily_change_pct": {
     "last_sent_date": "2026-11-27",
     "last_value": -8.83
   },
   "0050:daily_change_pct": {
-    "last_sent_date": "2026-11-27",
-    "last_value": -5.64
+    "last_sent_date": "2026-12-12",
+    "last_value": -5.43
   },
   "2382:daily_change_pct": {
     "last_sent_date": "2026-11-28",

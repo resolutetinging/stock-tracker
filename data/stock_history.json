@@ -1,15 +1,6 @@
 {
   "2330": [
     {
-      "date": "2025-11-06",
-      "close": 1465.0,
-      "change_pct": 0.34,
-      "volume": 29955147.0,
-      "pe_ratio": 26.03,
-      "dividend_yield": 1.16,
-      "pb_ratio": 8.29
-    },
-    {
       "date": "2025-11-07",
       "close": 1460.0,
       "change_pct": -0.34,
@@ -2339,18 +2330,18 @@
       "pe_ratio": 21.48,
       "dividend_yield": 1.04,
       "pb_ratio": 7.82
+    },
+    {
+      "date": "2026-12-11",
+      "close": 2010.0,
+      "change_pct": -4.74,
+      "volume": 39832879.0,
+      "pe_ratio": 20.46,
+      "dividend_yield": 1.09,
+      "pb_ratio": 7.45
     }
   ],
   "2454": [
-    {
-      "date": "2025-11-06",
-      "close": 1290.0,
-      "change_pct": -3.01,
-      "volume": 8025111.0,
-      "pe_ratio": 19.34,
-      "dividend_yield": 4.19,
-      "pb_ratio": 5.46
-    },
     {
       "date": "2025-11-07",
       "close": 1260.0,
@@ -4681,18 +4672,18 @@
       "pe_ratio": 61.04,
       "dividend_yield": 1.41,
       "pb_ratio": 13.02
+    },
+    {
+      "date": "2026-12-11",
+      "close": 3485.0,
+      "change_pct": -8.17,
+      "volume": 10185419.0,
+      "pe_ratio": 56.06,
+      "dividend_yield": 1.54,
+      "pb_ratio": 11.96
     }
   ],
   "2303": [
-    {
-      "date": "2025-11-06",
-      "close": 45.8,
-      "change_pct": -2.76,
-      "volume": 60793117.0,
-      "pe_ratio": 14.31,
-      "dividend_yield": 6.22,
-      "pb_ratio": 1.59
-    },
     {
       "date": "2025-11-07",
       "close": 45.0,
@@ -7023,18 +7014,18 @@
       "pe_ratio": 13.01,
       "dividend_yield": 2.96,
       "pb_ratio": 2.35
+    },
+    {
+      "date": "2026-12-11",
+      "close": 83.4,
+      "change_pct": -5.33,
+      "volume": 68279453.0,
+      "pe_ratio": 12.32,
+      "dividend_yield": 3.13,
+      "pb_ratio": 2.22
     }
   ],
   "2317": [
-    {
-      "date": "2025-11-06",
-      "close": 248.0,
-      "change_pct": 0.4,
-      "volume": 65794425.0,
-      "pe_ratio": 18.92,
-      "dividend_yield": 2.34,
-      "pb_ratio": 2.36
-    },
     {
       "date": "2025-11-07",
       "close": 244.0,
@@ -9365,18 +9356,18 @@
       "pe_ratio": 12.89,
       "dividend_yield": 3.37,
       "pb_ratio": 1.51
+    },
+    {
+      "date": "2026-12-11",
+      "close": 206.0,
+      "change_pct": -3.29,
+      "volume": 34222580.0,
+      "pe_ratio": 12.46,
+      "dividend_yield": 3.48,
+      "pb_ratio": 1.46
     }
   ],
   "2382": [
-    {
-      "date": "2025-11-06",
-      "close": 293.0,
-      "change_pct": 1.21,
-      "volume": 15069094.0,
-      "pe_ratio": 16.4,
-      "dividend_yield": 4.44,
-      "pb_ratio": 6.01
-    },
     {
       "date": "2025-11-07",
       "close": 287.0,
@@ -11707,18 +11698,18 @@
       "pe_ratio": 10.93,
       "dividend_yield": 5.82,
       "pb_ratio": 3.19
+    },
+    {
+      "date": "2026-12-11",
+      "close": 261.5,
+      "change_pct": -2.43,
+      "volume": 8666805.0,
+      "pe_ratio": 10.67,
+      "dividend_yield": 5.97,
+      "pb_ratio": 3.11
     }
   ],
   "3017": [
-    {
-      "date": "2025-11-06",
-      "close": 1495.0,
-      "change_pct": 3.46,
-      "volume": 6544619.0,
-      "pe_ratio": 48.87,
-      "dividend_yield": 0.66,
-      "pb_ratio": 19.57
-    },
     {
       "date": "2025-11-07",
       "close": 1465.0,
@@ -14049,18 +14040,18 @@
       "pe_ratio": 28.02,
       "dividend_yield": 0.82,
       "pb_ratio": 14.87
+    },
+    {
+      "date": "2026-12-11",
+      "close": 2285.0,
+      "change_pct": -9.86,
+      "volume": 2230907.0,
+      "pe_ratio": 25.26,
+      "dividend_yield": 0.91,
+      "pb_ratio": 13.4
     }
   ],
   "3661": [
-    {
-      "date": "2025-11-06",
-      "close": 3670.0,
-      "change_pct": 9.88,
-      "volume": 4296790.0,
-      "pe_ratio": 46.3,
-      "dividend_yield": 0.99,
-      "pb_ratio": 8.46
-    },
     {
       "date": "2025-11-07",
       "close": 3565.0,
@@ -16391,18 +16382,18 @@
       "pe_ratio": 46.05,
       "dividend_yield": 0.78,
       "pb_ratio": 5.64
+    },
+    {
+      "date": "2026-12-11",
+      "close": 3765.0,
+      "change_pct": -9.5,
+      "volume": 3340166.0,
+      "pe_ratio": 41.68,
+      "dividend_yield": 0.86,
+      "pb_ratio": 5.1
     }
   ],
   "2408": [
-    {
-      "date": "2025-11-06",
-      "close": 148.0,
-      "change_pct": 7.25,
-      "volume": 276959366.0,
-      "pe_ratio": null,
-      "dividend_yield": 0.0,
-      "pb_ratio": 2.91
-    },
     {
       "date": "2025-11-07",
       "close": 147.0,
@@ -18733,18 +18724,18 @@
       "pe_ratio": 6.41,
       "dividend_yield": 0.42,
       "pb_ratio": 2.73
+    },
+    {
+      "date": "2026-12-11",
+      "close": 303.0,
+      "change_pct": -6.77,
+      "volume": 32243486.0,
+      "pe_ratio": 5.98,
+      "dividend_yield": 0.45,
+      "pb_ratio": 2.55
     }
   ],
   "2344": [
-    {
-      "date": "2025-11-06",
-      "close": 59.0,
-      "change_pct": 5.36,
-      "volume": 40871416.0,
-      "pe_ratio": null,
-      "dividend_yield": 0.0,
-      "pb_ratio": 2.8
-    },
     {
       "date": "2025-11-07",
       "close": 58.1,
@@ -21075,18 +21066,18 @@
       "pe_ratio": 7.02,
       "dividend_yield": 0.46,
       "pb_ratio": 2.37
+    },
+    {
+      "date": "2026-12-11",
+      "close": 101.0,
+      "change_pct": -7.34,
+      "volume": 54637298.0,
+      "pe_ratio": 6.51,
+      "dividend_yield": 0.5,
+      "pb_ratio": 2.19
     }
   ],
   "0050": [
-    {
-      "date": "2025-11-06",
-      "close": 63.3,
-      "change_pct": 0.24,
-      "volume": 68680372.0,
-      "pe_ratio": null,
-      "dividend_yield": null,
-      "pb_ratio": null
-    },
     {
       "date": "2025-11-07",
       "close": 62.55,
@@ -23417,18 +23408,18 @@
       "pe_ratio": null,
       "dividend_yield": null,
       "pb_ratio": null
-    }
-  ],
-  "006208": [
+    },
     {
-      "date": "2025-11-06",
-      "close": 148.4,
-      "change_pct": 0.58,
-      "volume": 8126199.0,
+      "date": "2026-12-11",
+      "close": 86.15,
+      "change_pct": -5.43,
+      "volume": 388939820.0,
       "pe_ratio": null,
       "dividend_yield": null,
       "pb_ratio": null
-    },
+    }
+  ],
+  "006208": [
     {
       "date": "2025-11-07",
       "close": 146.25,
@@ -25759,18 +25750,18 @@
       "pe_ratio": null,
       "dividend_yield": null,
       "pb_ratio": null
-    }
-  ],
-  "00878": [
+    },
     {
-      "date": "2025-11-06",
-      "close": 21.55,
-      "change_pct": 0.42,
-      "volume": 44017567.0,
+      "date": "2026-12-11",
+      "close": 193.7,
+      "change_pct": -5.81,
+      "volume": 11953091.0,
       "pe_ratio": null,
       "dividend_yield": null,
       "pb_ratio": null
-    },
+    }
+  ],
+  "00878": [
     {
       "date": "2025-11-07",
       "close": 21.33,
@@ -28101,18 +28092,18 @@
       "pe_ratio": null,
       "dividend_yield": null,
       "pb_ratio": null
-    }
-  ],
-  "00919": [
+    },
     {
-      "date": "2025-11-06",
-      "close": 21.58,
-      "change_pct": 0.79,
-      "volume": 54887680.0,
+      "date": "2026-12-11",
+      "close": 27.5,
+      "change_pct": -3.34,
+      "volume": 120659748.0,
       "pe_ratio": null,
       "dividend_yield": null,
       "pb_ratio": null
-    },
+    }
+  ],
+  "00919": [
     {
       "date": "2025-11-07",
       "close": 21.4,
@@ -30440,6 +30431,15 @@
       "close": 27.31,
       "change_pct": 0.66,
       "volume": 94553498.0,
+      "pe_ratio": null,
+      "dividend_yield": null,
+      "pb_ratio": null
+    },
+    {
+      "date": "2026-12-11",
+      "close": 26.49,
+      "change_pct": -3.0,
+      "volume": 343799387.0,
       "pe_ratio": null,
       "dividend_yield": null,
       "pb_ratio": null
